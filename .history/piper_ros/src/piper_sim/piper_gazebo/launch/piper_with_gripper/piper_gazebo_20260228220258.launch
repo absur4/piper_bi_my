@@ -1,0 +1,9 @@
+<launch>
+  <include file="$(find piper_gazebo)/launch/piper_with_gripper/piper_world.launch" />   
+
+  <include file="$(find piper_gazebo)/launch/piper_with_gripper/piper_gazebo_controller.launch" />   
+
+  <node name="table" pkg="gazebo_ros" type="spawn_model" args="-file $(find wpr_simulation)/models/table.model -x 0.5 -y 0 -z 0 -urdf -model table" /> 
+
+  <node name="coke_can" pkg="gazebo_ros" type="spawn_model" args="-file $(find wpr_simulation)/models/coke_can.model -x 0.6 -y 0 -z 1.0 -urdf -model coke_can" /> [cite: 1, 5]
+</launch>
